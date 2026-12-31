@@ -1,3 +1,3 @@
 ;; Shareable config — release deps for GitHub distribution.
-{:deps {io.github.hive-agi/modex-bb {:git/tag "v0.1.0"
-                                     :git/sha "439ff17ea854dce14a3e3963d6c86c5400c72962"}}}
+{:deps {io.github.hive-agi/modex-bb {:git/tag "v0.2.6"
+                                     :git/sha "fc0414a34625e539bdd680fe49496243c6fbfcb5"}}}
