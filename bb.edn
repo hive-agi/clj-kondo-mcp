@@ -1,9 +1,9 @@
 {:paths ["src"]
  :pods {clj-kondo/clj-kondo {:version "2026.01.12"}}
- :deps {org.babashka/cli {:mvn/version "0.12.91"}
-        cheshire/cheshire {:mvn/version "6.2.0"}
-        io.github.hive-agi/modex-bb {:git/tag "v0.2.1"
-                                     :git/sha "c003655bb3dd9a330c2c29bceea311a4fb22b009"}}
+ :deps {org.babashka/cli {:mvn/version "0.12.92"}
+        cheshire/cheshire {:mvn/version "6.2.1"}
+        io.github.hive-agi/modex-bb {:git/tag "v0.2.4"
+                                     :git/sha "dac4f965fc59f3ac9aa37ec3a188a508ea4895e3"}}
  :tasks
  {server {:doc "Start the clj-kondo MCP server (babashka)"
           :task (exec 'clj-kondo-mcp.server/-main)}}}
